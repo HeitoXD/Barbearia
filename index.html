@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbearia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topo">
+        <div class="topo-aba-textos">
+            <h1 class="topo-titulo">Barbearia</h1>
+            <h2 class="topo-subtitlo">Saiba sobre nosso trabalho e agende seus pedidos</h2>
+        </div>
+        <div class="topo-aba-usuario">
+            <p class="topo-usuario">Barbearia vamos roubar seu dinheiro</p>
+            <p class="topo-perfil"></p>
+        </div>
+    </header>
+    <div class="imagem"></div>
+    <main>
+        <section class="conteudo">
+            <h2 class="conteudo-titulo">Saiba mais sobre nós</h2>
+            <p class="conteudo-subtitulo">Na nossa barbearia, cada detalhe é pensado para oferecer uma experiência completa. Unimos técnicas clássicas de barbearia com as tendências atuais de corte e visagismo, sempre respeitando o seu estilo e a sua rotina. Do café fresco na chegada ao acabamento final, nosso objetivo é que você se sinta em casa e saia daqui com a confiança renovada.</p>
+            <h2 class="titulo-servicos">Conheça os nosos serviços</h2>
+            <section class="servicos">
+                <section class="servicos-blocos">
+                    <div class="enfeite-sevico"></div>
+                    <h3 class="servicos-h3">Corte Masculino</h3>
+                    <p class="servicos-p">Do social ao degradê navalhado. Atendimento personalizado com lavagem, corte e finalização para garantir o melhor caimento no dia a dia.</p>
+                </section>
+                <section class="servicos-blocos">
+                    <div class="enfeite-sevico"></div>
+                    <h3 class="servicos-h3">Barba Completa</h3>
+                    <p class="servicos-p">Alinhamento preciso na navalha, toalha quente para abrir os poros e finalização com balm hidratante e óleo para barba.</p>
+                </section>
+                <section class="servicos-blocos">
+                    <div class="enfeite-sevico"></div>
+                    <h3 class="servicos-h3">Acabamento / Pezinho</h3>
+                    <p class="servicos-p">Manutenção rápida na navalha ou máquina para manter o corte sempre alinhado entre uma visita e outra.</p>
+                </section>
+                <section class="servicos-blocos">
+                    <div class="enfeite-sevico"></div>
+                    <h3 class="servicos-h3">Sobrancelha</h3>
+                    <p class="servicos-p">Limpeza discreta e natural na navalha ou pinça para valorizar a expressão do rosto.</p>
+                </section>
+            </section>
+            <h2 class="motivos">Por que escolher a nossa barbearia?</h2>
+            <ul class="motivos-ul">
+                <li class="motivos-li">Atendimento sem pressa: Trabalhamos com horário marcado para garantir que você tenha atenção exclusiva.</li>
+                <li class="motivos-li">Ambiente confortável: Música boa, espaço climatizado e um café sempre pronto enquanto você aguarda.</li>
+                <li class="motivos-li">Produtos de qualidade: Utilizamos pomadas, óleos e loções selecionados para cuidar da saúde do cabelo e da pele.</li>
+            </ul>
+        </section>
+        <section class="pedidos" id="pedidos">
+            <section class="conteudo-pedidos">
+                <h2 class="pedidos-titulo">Faça seu pedido</h2>
+                <form>
+                    <label for="tipo">Selecione o tipo de serviço:</label>
+                    <select id="tipo">
+                        <option value="none" disabled selected>Selecione o serviço...</option>
+                        <option value="Masculino">Corte Masculino</option>
+                        <option value="Barba">Barba Completa</option>
+                        <option value="Acabamento">Acabamento / Pezinho</option>
+                        <option value="Sobrancelha">Sobrancelha</option>
+                    </select>
+                    <label for="dia">Selecione o dia do serviço:</label>
+                    <select id="dia">
+                        <option value="none" disabled selected>Selecione um dia...</option>
+                        <option value="Segunda">Segunda</option>
+                        <option value="Terça">Terça</option>
+                        <option value="Quarta">Quarta</option>
+                        <option value="Quinta">Quinta</option>
+                        <option value="Sexta">Sexta</option>
+                        <option value="Sabado">Sabado</option>
+                    </select>
+                    <label for="horario">Selecione o horário do serviço:</label>
+                    <input type="number" id="horario" placeholder="Digite o horário..." min="09" max="20">
+                </form>
+                <button type="button" id="enviar-pedido">Enviar pedido</button>
+            </section>
+        </section>
+        <footer class="rodape">
+            <section class="rodape-texto">
+                <h2 class="rodape-titulo">Pronto para renovar o visual?</h2>
+                <p class="subtitulo-rodape">Garanta o seu horário em poucos cliques e venha conhecer o nosso espaço.</p>
+                <button class="botao-pedido" id="pedido">Agendar horário</button>
+                <ul class="rodape-lista">
+            </section>
+            <section class="rodape-outros">
+                <div class="rodape-blocos">
+                    <h2 class="rodape-h2">Nossos endereços:</h2>
+                    <p class="rodape-p">Casa de Benjamim</p>
+                    <p class="rodape-p">Casa de Bruno</p>
+                </div>
+                <div class="rodape-blocos">
+                    <h2 class="rodape-h2">Horário de funcionamento:</h2>
+                    <p class="rodape-p">Segunda a Sexta, das 09h ás 20h</p>
+                    <p class="rodape-p">Sabado, das 09h ás 13h</p>
+                </div>
+                <div class="rodape-blocos">
+                    <h2 class="rodape-h2">Instagram:</h2>
+                    <p class="rodape-p">barbearia@gmail.com</p>
+                    <p class="rodape-p">barbearia2@gmail.com</p>
+                </div>
+            </section>
+        </footer>
+        <section id="telinha" class="telinha">
+        <h5>O pedido que você acabou de fazer foi concluído com suceso!</h5>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
